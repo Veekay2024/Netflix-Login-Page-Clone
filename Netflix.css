@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background: #000;
+    color: #fff;
+    /* overflow-x: hidden; */
+    /* min-height: 100vh; */
+}
+
+/* Navbar Styles */
+.navbar {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 20px 50px;
+    z-index: 100;
+}
+
+.navbar-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-top img {
+    width: 200px;
+    cursor: pointer;
+    max-width: none;
+}
+
+.btn {
+    text-decoration: none;
+    border-radius: 4px;
+    background: #e50914;
+    color: #fff;
+    padding: 8px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #b20710;
+}
+
+.logo {
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 0 2px rgba(229,9,20,0.6));
+}
+
+.showcase {
+    display: flex; 
+    height: 400px;
+    flex-direction: column;
+    margin-top: 40px;
+    text-align: center;
+    padding: 0 20px; 
+    justify-content: center;
+    align-items: center;
+}
+
+.showcase-content h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    max-width: 800px;
+    margin: 0 auto 20px;
+    letter-spacing: 0.5px;
+
+}
+
+.showcase-content h3 {
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.showcase-content p {
+    font-size: 1rem;
+    margin-bottom: 40px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.body-main{
+  height: 100vh;
+  width: 100%;
+  min-width: 960px;
+  background: 
+  linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+  url("./Asset/HTML.img/Netflix bckground.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main .body-main{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.input-group {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.input-group input {
+    width: 380px;
+    padding: 18px 15px;
+    font-size: 1rem;
+    background: #313133;
+    border: 2px solid #888888;
+    color: #fff;
+    border-radius: 4px;
+    /* outline: none; */
+}
+
+.input-group input::placeholder {
+    color: #aaa;
+}
+
+.input-group input:focus {
+    border-color: #313133;
+}
+
+.btn-get-started {
+    background: #e50914;
+    color: #fff;
+    border: 1px solid #e50914;
+    padding: 18px 28px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-get-started:hover{
+    background: #b20710;
+}
+
+.btn-get-started i {
+     font-size: 0.9rem;   /* slightly smaller than text */
+    font-weight: 900;
+    transform: translateY(1px); 
+}
