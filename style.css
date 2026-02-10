@@ -31,17 +31,36 @@ html {
     padding: 2rem 5rem;
     z-index: 100;
 }
+@media (max-width: 506px) {
+    .navbar {
+        padding: 1.2rem 1.6rem;
+    }
+}
 
 .navbar-top {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
+@media (max-width: 506px) {
+    .navbar-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+} 
 
 .navbar-top img {
     width: 20rem;
     cursor: pointer;
     max-width: none;
+}
+@media (max-width: 506px) {
+    .navbar-top img {
+        width: 15rem;
+        max-width: 100%;
+        height: auto;
+    }
 }
 
 .btn {
@@ -53,6 +72,14 @@ html {
     font-weight: bold;
     cursor: pointer;
     transition: 0.3s ease;
+}
+@media (max-width: 506px) {
+    .btn {
+        padding: 0.9rem 1.5rem;
+        font-size: 1.5rem;
+        border-radius: 3px;
+        white-space: nowrap;
+    }
 }
 
 .btn:hover {
@@ -102,6 +129,11 @@ html {
     margin-bottom: 4rem;
     margin-top: 3rem;
     text-align: center;
+}
+@media (max-width: 597px) {
+    .showcase-content p {
+        font-size: 1.5rem;
+    }
 }
 
 .body-main{
@@ -154,6 +186,14 @@ main .body-main{
     border-radius: 4px;
     /* outline: none; */
 }
+@media (max-width: 597px) {
+    .input-group input {
+        flex-direction: column;
+        gap: 1.2rem;
+        width: 100%;
+    }
+}
+
 
 .input-group input::placeholder {
     color: #aaa;
@@ -192,4 +232,9 @@ main .body-main{
      font-size: 0.9rem;   /* slightly smaller than text */
     font-weight: 900;
     transform: translateY(1px); 
+}
+@media (max-width: 597px) {
+    .btn-get-started i {
+        display: none;
+    }
 }
